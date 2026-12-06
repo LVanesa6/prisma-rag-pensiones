@@ -1,0 +1,28 @@
+# Claves (nunca se suben)
+.env
+.streamlit/secrets.toml
+
+# Base vectorial generada (se reconstruye con: python ingesta.py)
+chroma_pensiones/
+chroma_*/
+
+# Entornos virtuales y cachés
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Material de trabajo que no hace parte del proyecto
+_descargas/
+material/
+pdfs/
+rag_2.py
+rag_3.py
+*.docx
+
+# Configuración local de herramientas
+.claude/
+
+# Respuestas completas de la batería (la tabla está en informe/)
+resultados/

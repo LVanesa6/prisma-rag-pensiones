@@ -1,0 +1,25 @@
+# Tema visual de Prisma: oscuro, con el menú y tus datos en la barra de la izquierda.
+# Los detalles están en tema.py y en el README (sección "Diseño de la interfaz").
+# La interfaz es neutra (blanco y grises sobre casi negro) para que el color quede solo para los datos.
+[theme]
+base = "dark"
+primaryColor = "#f2f1ec"
+backgroundColor = "#0e0f13"
+secondaryBackgroundColor = "#1b1c22"
+textColor = "#f2f1ec"
+borderColor = "#2b2c34"
+linkColor = "#9cc6ff"
+baseRadius = "10px"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+
+[theme.sidebar]
+backgroundColor = "#14151a"
+secondaryBackgroundColor = "#202128"
+borderColor = "#2b2c34"
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+headless = true

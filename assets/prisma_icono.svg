@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 32" width="40" height="32">
+  <!-- Prisma: un rayo de luz entra al prisma y sale en los tres colores de la app (versión para fondo oscuro) -->
+  <path d="M0 19.5 L11 16" stroke="#a9a79f" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M23 15 L39 8" stroke="#3d8be8" stroke-width="3" stroke-linecap="round"/>
+  <path d="M23 16.5 L39 16.5" stroke="#8b7cf2" stroke-width="3" stroke-linecap="round"/>
+  <path d="M23 18 L39 25" stroke="#e8702f" stroke-width="3" stroke-linecap="round"/>
+  <path d="M16.5 3 L29 27.5 L4 27.5 Z" fill="#f2f1ec" stroke="#f2f1ec" stroke-width="2" stroke-linejoin="round"/>
+</svg>

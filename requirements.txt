@@ -1,0 +1,20 @@
+# PyTorch solo CPU (más liviano; necesario para desplegar gratis en Streamlit Cloud)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+
+# RAG
+langchain-core>=1.0
+langchain-community
+langchain-text-splitters
+langchain-chroma
+langchain-huggingface
+langchain-groq
+groq  # Whisper: preguntas por voz
+langchain-tavily
+sentence-transformers
+chromadb
+pypdf
+
+# Interfaz y configuración
+streamlit>=1.68
+python-dotenv
