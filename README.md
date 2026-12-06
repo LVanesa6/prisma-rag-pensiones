@@ -82,6 +82,8 @@ Se necesita Python 3.11 o superior, una clave de [Groq](https://console.groq.com
 [Tavily](https://app.tavily.com) (las dos son gratis).
 
 ```powershell
+git clone https://github.com/LVanesa6/prisma-rag-pensiones.git
+cd prisma-rag-pensiones
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
